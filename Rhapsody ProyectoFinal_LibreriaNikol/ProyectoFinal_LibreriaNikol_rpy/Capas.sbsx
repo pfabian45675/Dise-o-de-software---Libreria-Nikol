@@ -12,14 +12,14 @@
 			<_id type="a">GUID db09c1fa-612e-43a7-ab60-52c2de1b126a</_id>
 			<_myState type="a">8192</_myState>
 			<_name type="a">Capas</_name>
-			<_modifiedTimeWeak type="a">7.18.2021::5:4:47</_modifiedTimeWeak>
-			<_modifiedTime type="a">7.18.2021::5:4:47</_modifiedTime>
+			<_modifiedTimeWeak type="a">7.18.2021::6:48:42</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::6:57:48</_modifiedTime>
 			<_lastID type="a">1</_lastID>
-			<weakCGTime type="a">7.18.2021::5:4:47</weakCGTime>
+			<weakCGTime type="a">7.18.2021::6:48:42</weakCGTime>
 			<strongCGTime type="a">7.18.2021::5:2:45</strongCGTime>
 			<_defaultComposite type="s">GUID cde573f5-7b32-4d53-8e2e-6bf2ff3432e4</_defaultComposite>
 			<_eventsBaseID type="a">-1</_eventsBaseID>
-			<_configurationRelatedTime type="a">12.31.1969::19:0:0</_configurationRelatedTime>
+			<_configurationRelatedTime type="a">1.2.1990::0:0:0</_configurationRelatedTime>
 			<AggregatesList type="e">
 				<value>GUID ae6c2317-f242-4388-9264-14cdb5d93455</value>
 				<value>GUID 34682a11-2687-4714-9e1a-6fedca1ea51b</value>
@@ -136,8 +136,8 @@
 			</_properties>
 			<_name type="a">Capas de diseno</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">7.18.2021::5:6:21</_modifiedTime>
-			<_lastModifiedTime type="a">7.18.2021::5:6:21</_lastModifiedTime>
+			<_modifiedTime type="a">7.18.2021::6:49:3</_modifiedTime>
+			<_lastModifiedTime type="a">7.18.2021::6:49:3</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -317,16 +317,16 @@
 			<m_pModelObject type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">ISubsystem</_hm2Class>
-					<_hfilename type="a">.\Controller.sbsx</_hfilename>
+					<_hfilename type="a">.\Model.sbsx</_hfilename>
 					<_hsubsystem type="a">Modelo_Diseno::Capas</_hsubsystem>
-					<_hname type="a">Controller</_hname>
+					<_hname type="a">Model</_hname>
 					<_hid type="a">GUID 6094af7f-e680-4b0c-9a0a-942b134d3c91</_hid>
 				</IHandle>
 			</m_pModelObject>
 			<m_pParent type="s">GUID 2c57bdcd-c526-4b05-a714-6230d2f6a9cb</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">Controller</m_str>
+					<m_str type="a">Model</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -370,16 +370,16 @@
 			<m_pModelObject type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">ISubsystem</_hm2Class>
-					<_hfilename type="a">.\Model.sbsx</_hfilename>
+					<_hfilename type="a">.\Controller.sbsx</_hfilename>
 					<_hsubsystem type="a">Modelo_Diseno::Capas</_hsubsystem>
-					<_hname type="a">Model</_hname>
+					<_hname type="a">Controller</_hname>
 					<_hid type="a">GUID 6e557ad1-342a-44ab-9459-11030e716c72</_hid>
 				</IHandle>
 			</m_pModelObject>
 			<m_pParent type="s">GUID 2c57bdcd-c526-4b05-a714-6230d2f6a9cb</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">Model</m_str>
+					<m_str type="a">Controller</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -425,7 +425,7 @@
 					<_hm2Class type="a">IDependency</_hm2Class>
 					<_hfilename type="a">.\View.sbsx</_hfilename>
 					<_hsubsystem type="a">Modelo_Diseno::Capas::View</_hsubsystem>
-					<_hname type="a">Controller</_hname>
+					<_hname type="a">Model</_hname>
 					<_hid type="a">GUID d68a4056-3f7d-463d-a0fe-c41729841783</_hid>
 				</IHandle>
 			</m_pModelObject>
@@ -485,9 +485,9 @@
 			<m_pModelObject type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDependency</_hm2Class>
-					<_hfilename type="a">.\Controller.sbsx</_hfilename>
-					<_hsubsystem type="a">Modelo_Diseno::Capas::Controller</_hsubsystem>
-					<_hname type="a">Model</_hname>
+					<_hfilename type="a">.\Model.sbsx</_hfilename>
+					<_hsubsystem type="a">Modelo_Diseno::Capas::Model</_hsubsystem>
+					<_hname type="a">Controller</_hname>
 					<_hid type="a">GUID 3f0d2d05-30b5-4c93-9e6c-ff86813f5522</_hid>
 				</IHandle>
 			</m_pModelObject>
@@ -546,11 +546,11 @@
 			<_id type="a">GUID 34682a11-2687-4714-9e1a-6fedca1ea51b</_id>
 		</ISubsystem>
 		<ISubsystem type="e">
-			<fileName type="a">Controller</fileName>
+			<fileName type="a">Model</fileName>
 			<_id type="a">GUID 6094af7f-e680-4b0c-9a0a-942b134d3c91</_id>
 		</ISubsystem>
 		<ISubsystem type="e">
-			<fileName type="a">Model</fileName>
+			<fileName type="a">Controller</fileName>
 			<_id type="a">GUID 6e557ad1-342a-44ab-9459-11030e716c72</_id>
 		</ISubsystem>
 		<IClass type="e">
@@ -558,7 +558,7 @@
 			<_myState type="a">40960</_myState>
 			<_name type="a">TopLevel</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.31.1969::19:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
 			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
 			<_itsStateChart type="r">
